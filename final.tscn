@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://db2f8shollgx3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(794, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
+size = Vector2(99, 96.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_edh6e"]
+size = Vector2(71, 124)
+
+[node name="floornachalo2" type="StaticBody2D" unique_id=461817002]
+position = Vector2(396, 709)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=799864169]
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=288184279]
+position = Vector2(207, -59)
+shape = SubResource("RectangleShape2D_yf5fn")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="." unique_id=214930995]
+position = Vector2(-362.5, -72)
+shape = SubResource("RectangleShape2D_edh6e")

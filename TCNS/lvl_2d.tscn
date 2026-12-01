@@ -26,6 +26,9 @@ size = Vector2(0, 180)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
 size = Vector2(2, 182)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qey7g"]
+size = Vector2(72, 124)
+
 [node name="Lvl" type="Node2D" unique_id=537111896]
 script = ExtResource("3_level")
 
@@ -158,6 +161,10 @@ position = Vector2(3242, 558)
 
 [node name="Coin2" parent="." unique_id=564604537 instance=ExtResource("6_c35w1")]
 position = Vector2(2256, 624)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=62190113]
+position = Vector2(3754, 535)
+shape = SubResource("RectangleShape2D_qey7g")
 
 [connection signal="body_entered" from="testWin" to="testWin" method="_on_body_entered"]
 [connection signal="body_entered" from="AnimatableBody2D/Killarea" to="AnimatableBody2D" method="_on_killarea_body_entered"]

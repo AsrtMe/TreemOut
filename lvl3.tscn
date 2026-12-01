@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://b4vmo2c5tmi00"]
+
+[ext_resource type="PackedScene" uid="uid://c25njki30ti2c" path="res://TCNS/platformakorot.tscn" id="1_alimj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lpjth"]
+size = Vector2(1508.5, 22)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4k7vt"]
+size = Vector2(98, 159)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_alimj"]
+size = Vector2(26, 124)
+
+[node name="CollisionShape2D" type="CollisionShape2D" unique_id=1132397977]
+position = Vector2(755, 705)
+shape = SubResource("RectangleShape2D_lpjth")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1719441804]
+position = Vector2(-703, -92)
+shape = SubResource("RectangleShape2D_4k7vt")
+
+[node name="plarform" parent="." unique_id=141353478 instance=ExtResource("1_alimj")]
+position = Vector2(94, -131)
+
+[node name="plarform3" parent="." unique_id=796224985 instance=ExtResource("1_alimj")]
+position = Vector2(332, -189)
+
+[node name="plarform4" parent="." unique_id=2020683325 instance=ExtResource("1_alimj")]
+position = Vector2(551, -253)
+
+[node name="plarform5" parent="." unique_id=270760729 instance=ExtResource("1_alimj")]
+position = Vector2(801, -332)
+
+[node name="plarform6" parent="." unique_id=433706780 instance=ExtResource("1_alimj")]
+position = Vector2(518, -404)
+
+[node name="plarform7" parent="." unique_id=937583155 instance=ExtResource("1_alimj")]
+position = Vector2(221, -427)
+
+[node name="plarform8" parent="." unique_id=815310738 instance=ExtResource("1_alimj")]
+position = Vector2(-93, -472)
+
+[node name="plarform9" parent="." unique_id=1588482663 instance=ExtResource("1_alimj")]
+position = Vector2(-421, -473)
+
+[node name="plarform10" parent="." unique_id=803581298 instance=ExtResource("1_alimj")]
+position = Vector2(-695, -521)
+
+[node name="plarform11" parent="." unique_id=673887835 instance=ExtResource("1_alimj")]
+position = Vector2(-520, -691)
+
+[node name="plarform12" parent="." unique_id=512423473 instance=ExtResource("1_alimj")]
+position = Vector2(-290, -753)
+
+[node name="plarform13" parent="." unique_id=328145524 instance=ExtResource("1_alimj")]
+position = Vector2(-37, -817)
+
+[node name="plarform14" parent="." unique_id=1526965187 instance=ExtResource("1_alimj")]
+position = Vector2(304, -817)
+
+[node name="plarform15" parent="." unique_id=818159374 instance=ExtResource("1_alimj")]
+position = Vector2(641, -817)
+
+[node name="plarform16" parent="." unique_id=1713734484 instance=ExtResource("1_alimj")]
+position = Vector2(838, -928)
+
+[node name="plarform17" parent="." unique_id=732405258 instance=ExtResource("1_alimj")]
+position = Vector2(549, -988)
+
+[node name="plarform18" parent="." unique_id=2013006905 instance=ExtResource("1_alimj")]
+position = Vector2(253, -1022)
+
+[node name="plarform19" parent="." unique_id=422491321 instance=ExtResource("1_alimj")]
+position = Vector2(-17, -1037)
+
+[node name="plarform20" parent="." unique_id=1422422367 instance=ExtResource("1_alimj")]
+position = Vector2(-364, -1071)
+
+[node name="plarform21" parent="." unique_id=786200472 instance=ExtResource("1_alimj")]
+position = Vector2(-179, -1174)
+
+[node name="plarform22" parent="." unique_id=2022430627 instance=ExtResource("1_alimj")]
+position = Vector2(253, -1215)
+
+[node name="plarform23" parent="." unique_id=424613420 instance=ExtResource("1_alimj")]
+position = Vector2(596, -1215)
+
+[node name="plarform24" parent="." unique_id=1029720551 instance=ExtResource("1_alimj")]
+position = Vector2(731, -1215)
+
+[node name="plarform2" parent="." unique_id=2112342486 instance=ExtResource("1_alimj")]
+position = Vector2(-151, -74)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=843672551]
+position = Vector2(785, -1282)
+shape = SubResource("RectangleShape2D_alimj")
