@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bky1yljrgwvx4"]
+
+[ext_resource type="Script" uid="uid://b04jbgsbax8yp" path="res://TCNS/portal.gd" id="1_qic87"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_tyo6h"]
+size = Vector2(72, 124)
+
+[node name="Node2D" type="Node2D" unique_id=316138138]
+
+[node name="Portal" type="Area2D" parent="." unique_id=1123075452]
+position = Vector2(418, -74)
+script = ExtResource("1_qic87")
+target_scene = "uid://cm2b7v4et4c2l"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Portal" unique_id=546957055]
+position = Vector2(1, 1)
+shape = SubResource("RectangleShape2D_tyo6h")
+
+[connection signal="body_entered" from="Portal" to="Portal" method="_on_body_entered"]
