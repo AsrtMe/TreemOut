@@ -46,17 +46,17 @@ theme_override_font_sizes/font_size = 20
 text = "Время: 5"
 
 [node name="CoinsLabel" type="Label" parent="HUD" unique_id=1183395214]
-offset_left = 120.0
+offset_left = 137.0
 offset_top = 20.0
-offset_right = 224.0
+offset_right = 241.0
 offset_bottom = 48.0
 theme_override_font_sizes/font_size = 20
 text = "Монеты: 0"
 
 [node name="HeightLabel" type="Label" parent="HUD" unique_id=263051931]
-offset_left = 242.0
+offset_left = 258.0
 offset_top = 20.0
-offset_right = 354.0
+offset_right = 370.0
 offset_bottom = 54.0
 theme_override_font_sizes/font_size = 20
 text = "Высота: 0м"
@@ -99,10 +99,11 @@ position = Vector2(3242, 558)
 [node name="Coin2" parent="." unique_id=564604537 instance=ExtResource("6_c35w1")]
 position = Vector2(2256, 624)
 
-[node name="Portal" type="Area2D" parent="." unique_id=2042780357]
+[node name="Portal" type="Area2D" parent="." unique_id=2042780357 node_paths=PackedStringArray("run_timer")]
 position = Vector2(4968, 531)
 script = ExtResource("7_qha7y")
 target_scene = "uid://bky1yljrgwvx4"
+run_timer = NodePath("../RunTimer")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Portal" unique_id=349068371]
 position = Vector2(1, 1)

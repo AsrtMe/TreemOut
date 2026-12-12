@@ -1,6 +1,7 @@
 extends CharacterBody2D
 class_name Doni
 signal died 
+signal won
 
 var speed = 600
 var jump_speed = 550
@@ -25,6 +26,9 @@ func _unhandled_input(event: InputEvent) -> void:
 
 func die() -> void:
 	state_machine.on_child_transition(state_machine.current_state, "dead")
+	
+func win() -> void:
+	state_machine.on_child_transition(state_machine.current_state, "victory")
 
 func get_bonus():
 	jumps_left += 1

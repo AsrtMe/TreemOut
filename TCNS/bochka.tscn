@@ -1,3 +1,16 @@
 [gd_scene format=3 uid="uid://cm2b7v4et4c2l"]
 
-[node name="Node2D" type="Node2D" unique_id=297776438]
+[ext_resource type="Script" uid="uid://7pyednalvo30" path="res://TCNS/bochka.gd" id="1_b4xa6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_r6tl1"]
+size = Vector2(460, 362)
+
+[node name="Bochka" type="Area2D" unique_id=358465194]
+script = ExtResource("1_b4xa6")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=169778290]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=521019797]
+shape = SubResource("RectangleShape2D_r6tl1")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

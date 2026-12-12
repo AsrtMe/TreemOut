@@ -4,10 +4,10 @@
 [ext_resource type="Texture2D" uid="uid://k7mka0qrh251" path="res://assets/Player/Sprite-JUMP-Sheet.png" id="2_qtefo"]
 [ext_resource type="Texture2D" uid="uid://bxixr3byy23am" path="res://assets/Player/Sprite-IDLE.png" id="2_x4mlx"]
 [ext_resource type="Script" uid="uid://cfcjmtfg4dcwy" path="res://scripts/player_states/state_machine.gd" id="3_state_machine"]
-[ext_resource type="Texture2D" uid="uid://p5qhf88m8xpm" path="res://assets/Player/Sprite-RUN-Sheet.png" id="3_w3j4o"]
 [ext_resource type="Script" uid="uid://x8bpih1ygvun" path="res://scripts/player_states/motion.gd" id="4_motion"]
 [ext_resource type="Texture2D" uid="uid://p5qhf88m8xpm" path="res://assets/Player/Sprite-Run-Sheet.png" id="4_w3j4o"]
 [ext_resource type="Script" uid="uid://b4qxhg5bvikci" path="res://TCNS/dead.gd" id="5_x4mlx"]
+[ext_resource type="Script" uid="uid://c0oej67avu4p3" path="res://TCNS/victory.gd" id="8_w3j4o"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_qtefo"]
 atlas = ExtResource("2_qtefo")
@@ -22,19 +22,19 @@ atlas = ExtResource("2_qtefo")
 region = Rect2(64, 0, 32, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_bdmh2"]
-atlas = ExtResource("3_w3j4o")
+atlas = ExtResource("4_w3j4o")
 region = Rect2(0, 0, 32, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_4eljh"]
-atlas = ExtResource("3_w3j4o")
+atlas = ExtResource("4_w3j4o")
 region = Rect2(32, 0, 32, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_mk428"]
-atlas = ExtResource("3_w3j4o")
+atlas = ExtResource("4_w3j4o")
 region = Rect2(64, 0, 32, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_j3201"]
-atlas = ExtResource("3_w3j4o")
+atlas = ExtResource("4_w3j4o")
 region = Rect2(96, 0, 32, 48)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_h6jbj"]
@@ -214,4 +214,8 @@ player = NodePath("../..")
 
 [node name="Dead" type="Node" parent="StateMachine" unique_id=2043568762 node_paths=PackedStringArray("player")]
 script = ExtResource("5_x4mlx")
+player = NodePath("../..")
+
+[node name="Victory" type="Node" parent="StateMachine" unique_id=1808632740 node_paths=PackedStringArray("player")]
+script = ExtResource("8_w3j4o")
 player = NodePath("../..")

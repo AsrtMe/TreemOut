@@ -15,8 +15,12 @@ func _ready() -> void:
 	player = $DONI
 	death_screen.hide()
 	player.died.connect(_on_player_died)
+	player.won.connect(_on_player_won)
 	run_timer.timeout.connect(_on_run_timer_timeout)
-	run_timer.start(GameData.time_limit)
+	if GameData.time_left > 0:
+		run_timer.start(GameData.time_left)
+	else:
+		run_timer.start(GameData.time_limit)
 	start_y = player.global_position.y
 
 func _physics_process(_delta: float) -> void:
@@ -30,6 +34,10 @@ func _on_player_died() -> void:
 	run_timer.stop()
 	death_screen.show()
 	
+func _on_player_won() -> void:
+	game_over = true
+	run_timer.stop()
+
 func _on_run_timer_timeout() -> void:
 	if not game_over:
 		time_label.text = "Время: 0"

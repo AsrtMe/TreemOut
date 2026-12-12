@@ -29,6 +29,7 @@ func roll_time() -> void:
 		return
 
 	GameData.coins -= ROLL_COST
+	GameData.rolls += 1
 
 	var bonus_time := randi_range(1, 3)
 	GameData.time_limit += bonus_time

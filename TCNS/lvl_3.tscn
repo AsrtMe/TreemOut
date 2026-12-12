@@ -1,25 +1,22 @@
 [gd_scene format=3 uid="uid://bky1yljrgwvx4"]
 
-[ext_resource type="Script" uid="uid://b04jbgsbax8yp" path="res://TCNS/portal.gd" id="1_qic87"]
+[ext_resource type="Script" uid="uid://d3g6ljwjdc5cm" path="res://TCNS/level_manager.gd" id="1_8o8m2"]
 [ext_resource type="PackedScene" uid="uid://clumw03ivf1pg" path="res://TCNS/platformdlina.tscn" id="2_tyo6h"]
 [ext_resource type="PackedScene" uid="uid://eakk3mch0knc" path="res://TCNS/doni.tscn" id="3_of6ra"]
 [ext_resource type="PackedScene" uid="uid://c25njki30ti2c" path="res://TCNS/platformakorot.tscn" id="4_c4eaj"]
 [ext_resource type="PackedScene" uid="uid://cjkouvgtkoo0" path="res://TCNS/platfomasten.tscn" id="5_8l5p1"]
+[ext_resource type="PackedScene" uid="uid://bolsn52eus3ok" path="res://TCNS/Wall.tscn" id="6_3sjfd"]
 [ext_resource type="PackedScene" uid="uid://dcctkdiilde2p" path="res://TCNS/coin.tscn" id="6_coin3"]
+[ext_resource type="PackedScene" uid="uid://cm2b7v4et4c2l" path="res://TCNS/bochka.tscn" id="7_wqmti"]
+[ext_resource type="PackedScene" uid="uid://bsplh7mqtresw" path="res://TCNS/victory_screen.tscn" id="8_fvn64"]
+[ext_resource type="PackedScene" uid="uid://c5dbb2kj6fiq6" path="res://TCNS/Deadscreen.tscn" id="10_dai8f"]
+[ext_resource type="PackedScene" uid="uid://xyg0g6txrff4" path="res://TCNS/spikes.tscn" id="11_dai8f"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_tyo6h"]
-size = Vector2(65, 124)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8l5p1"]
+size = Vector2(98, 159)
 
 [node name="Node2D" type="Node2D" unique_id=316138138]
-
-[node name="Portal" type="Area2D" parent="." unique_id=1123075452]
-position = Vector2(32, 645)
-rotation = 3.1415927
-script = ExtResource("1_qic87")
-target_scene = "uid://cm2b7v4et4c2l"
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Portal" unique_id=546957055]
-shape = SubResource("RectangleShape2D_tyo6h")
+script = ExtResource("1_8o8m2")
 
 [node name="StaticBody2D" parent="." unique_id=2144184628 instance=ExtResource("2_tyo6h")]
 position = Vector2(0, 747)
@@ -27,8 +24,14 @@ position = Vector2(0, 747)
 [node name="Монета 01" parent="StaticBody2D" unique_id=216011623 instance=ExtResource("6_coin3")]
 position = Vector2(460, -63)
 
+[node name="StaticBody2D5" parent="." unique_id=118536631 instance=ExtResource("2_tyo6h")]
+position = Vector2(484, -4624)
+
+[node name="Монета 01" parent="StaticBody2D5" unique_id=917144863 instance=ExtResource("6_coin3")]
+position = Vector2(460, -63)
+
 [node name="DONI" parent="." unique_id=1871921931 instance=ExtResource("3_of6ra")]
-position = Vector2(111, 678)
+position = Vector2(119, 678)
 
 [node name="Camera2D" type="Camera2D" parent="DONI" unique_id=223053210]
 
@@ -419,10 +422,7 @@ position = Vector2(-1603, -189)
 position = Vector2(-2056, -261)
 
 [node name="Финиш" parent="10 Влево" unique_id=541995763 instance=ExtResource("2_tyo6h")]
-position = Vector2(-3903, -312)
-
-[node name="Монета 22" parent="10 Влево/Финиш" unique_id=21823409 instance=ExtResource("6_coin3")]
-position = Vector2(1441, -63)
+position = Vector2(-3764, -293)
 
 [node name="Левая стена" parent="." unique_id=1972764130 instance=ExtResource("5_8l5p1")]
 position = Vector2(-10, 697)
@@ -432,4 +432,64 @@ rotation = -1.5707964
 position = Vector2(5189, 697)
 rotation = -1.5707964
 
-[connection signal="body_entered" from="Portal" to="Portal" method="_on_body_entered"]
+[node name="Vxod" type="StaticBody2D" parent="." unique_id=769101626]
+position = Vector2(49, 629)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Vxod" unique_id=866763356]
+position = Vector2(0, -1)
+shape = SubResource("RectangleShape2D_8l5p1")
+
+[node name="StaticBody2D2" parent="." unique_id=109999479 instance=ExtResource("6_3sjfd")]
+position = Vector2(526, -4216)
+
+[node name="StaticBody2D6" parent="." unique_id=393451866 instance=ExtResource("6_3sjfd")]
+position = Vector2(529, -4404)
+
+[node name="StaticBody2D3" parent="." unique_id=1727481491 instance=ExtResource("6_3sjfd")]
+position = Vector2(1976, -4416)
+
+[node name="StaticBody2D4" parent="." unique_id=250629688 instance=ExtResource("6_3sjfd")]
+position = Vector2(1976, -4416)
+
+[node name="Bochka" parent="." unique_id=358465194 instance=ExtResource("7_wqmti")]
+position = Vector2(846, -4146)
+
+[node name="VictoryScreen" parent="." unique_id=1420203475 instance=ExtResource("8_fvn64")]
+
+[node name="DeathScreen" parent="." unique_id=642176519 instance=ExtResource("10_dai8f")]
+visible = false
+
+[node name="RunTimer" type="Timer" parent="." unique_id=358998653]
+wait_time = 10.0
+one_shot = true
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=1383426825]
+
+[node name="TimeLabel" type="Label" parent="HUD" unique_id=1070055227]
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 85.0
+offset_bottom = 43.0
+theme_override_font_sizes/font_size = 20
+text = "Время: 5"
+
+[node name="CoinsLabel" type="Label" parent="HUD" unique_id=1158222155]
+offset_left = 145.0
+offset_top = 20.0
+offset_right = 249.0
+offset_bottom = 48.0
+theme_override_font_sizes/font_size = 20
+text = "Монеты: 0"
+
+[node name="HeightLabel" type="Label" parent="HUD" unique_id=1343062735]
+offset_left = 274.0
+offset_top = 20.0
+offset_right = 386.0
+offset_bottom = 54.0
+theme_override_font_sizes/font_size = 20
+text = "Высота: 0м"
+
+[node name="Spikes" parent="." unique_id=995358302 instance=ExtResource("11_dai8f")]
+position = Vector2(1851, 626)
+
+[connection signal="won" from="DONI" to="VictoryScreen" method="_on_doni_won"]

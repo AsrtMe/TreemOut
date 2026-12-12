@@ -7,6 +7,7 @@ func Enter() -> void:
 	player.velocity.x = 0
 	print("Персонаж умер")
 	player.died.emit()
+	GameData.deaths += 1
 
 func physics_Update(delta: float) -> void:
 	if not player.is_on_floor():
