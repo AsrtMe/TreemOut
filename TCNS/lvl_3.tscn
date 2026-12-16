@@ -40,387 +40,543 @@ position = Vector2(119, 678)
 position = Vector2(1791, 667)
 
 [node name="StaticBody2D2" parent="01 Вправо" unique_id=141353478 instance=ExtResource("4_c4eaj")]
-position = Vector2(44, 7)
+position = Vector2(44.3333333, 7)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D3" parent="01 Вправо" unique_id=139951528 instance=ExtResource("4_c4eaj")]
-position = Vector2(465, -41)
+position = Vector2(465.333333, -41)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D4" parent="01 Вправо" unique_id=1514429443 instance=ExtResource("4_c4eaj")]
-position = Vector2(838, -131)
+position = Vector2(812.777778, -131)
+scale = Vector2(1.18518519, 1)
 
 [node name="Монета 02" parent="01 Вправо/StaticBody2D4" unique_id=47025979 instance=ExtResource("6_coin3")]
-position = Vector2(50, -30)
+position = Vector2(54.1875, -30)
+scale = Vector2(0.84375, 1)
 
 [node name="StaticBody2D23" parent="01 Вправо" unique_id=333426105 instance=ExtResource("4_c4eaj")]
-position = Vector2(969, -131)
+position = Vector2(972.777778, -131)
+scale = Vector2(1.18518519, 1)
 
 [node name="Место 01 Шипы" type="Marker2D" parent="01 Вправо" unique_id=156097766]
 position = Vector2(1231, -138)
 gizmo_extents = 18.0
 
 [node name="StaticBody2D5" parent="01 Вправо" unique_id=999080893 instance=ExtResource("4_c4eaj")]
-position = Vector2(1450, -131)
+position = Vector2(1473.74444, -131)
+scale = Vector2(1.4962963, 1)
 
 [node name="Монета 03" parent="01 Вправо/StaticBody2D5" unique_id=97037100 instance=ExtResource("6_coin3")]
-position = Vector2(48, -30)
+position = Vector2(31.5816832, -30)
+scale = Vector2(0.668316832, 1)
 
 [node name="StaticBody2D6" parent="01 Вправо" unique_id=50395444 instance=ExtResource("4_c4eaj")]
-position = Vector2(1823, -221)
+position = Vector2(1839.33333, -221)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D7" parent="01 Вправо" unique_id=1822899088 instance=ExtResource("4_c4eaj")]
-position = Vector2(2186, -301)
+position = Vector2(2175.68889, -301)
+scale = Vector2(1.12592593, 1)
 
 [node name="Монета 04" parent="01 Вправо/StaticBody2D7" unique_id=26786460 instance=ExtResource("6_coin3")]
-position = Vector2(55, -30)
+position = Vector2(58.0065789, -30)
+scale = Vector2(0.888157895, 1)
 
 [node name="StaticBody2D24" parent="01 Вправо" unique_id=1596711518 instance=ExtResource("4_c4eaj")]
-position = Vector2(2317, -301)
+position = Vector2(2327.68889, -301)
+scale = Vector2(1.12592593, 1)
 
 [node name="02 Влево" type="Node2D" parent="." unique_id=825149603]
 position = Vector2(3715, 275)
 
 [node name="StaticBody2D8" parent="02 Влево" unique_id=111257575 instance=ExtResource("4_c4eaj")]
-position = Vector2(-87, 7)
+position = Vector2(-86.6666667, 7)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D9" parent="02 Влево" unique_id=1576681876 instance=ExtResource("4_c4eaj")]
-position = Vector2(-492, -53)
+position = Vector2(-491.666667, -53)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D10" parent="02 Влево" unique_id=1284810179 instance=ExtResource("4_c4eaj")]
-position = Vector2(-933, -93)
+position = Vector2(-932.666667, -93)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D11" parent="02 Влево" unique_id=2020025856 instance=ExtResource("4_c4eaj")]
-position = Vector2(-1321, -177)
+position = Vector2(-1310.31111, -177)
+scale = Vector2(1.12592593, 1)
 
 [node name="Монета 05" parent="02 Влево/StaticBody2D11" unique_id=70914395 instance=ExtResource("6_coin3")]
-position = Vector2(-1, -30)
+position = Vector2(-10.3815789, -30)
+scale = Vector2(0.888157895, 1)
 
 [node name="StaticBody2D25" parent="02 Влево" unique_id=1249812626 instance=ExtResource("4_c4eaj")]
-position = Vector2(-1452, -177)
+position = Vector2(-1462.31111, -177)
+scale = Vector2(1.12592593, 1)
 
 [node name="Место 02 Камнепад" type="Marker2D" parent="02 Влево" unique_id=119871874]
 position = Vector2(-1673, -184)
 gizmo_extents = 18.0
 
 [node name="StaticBody2D12" parent="02 Влево" unique_id=2110534354 instance=ExtResource("4_c4eaj")]
-position = Vector2(-1937, -177)
+position = Vector2(-1845.73333, -177)
+scale = Vector2(0.844444444, 1)
+
+[node name="Свободная часть площадки" parent="02 Влево" unique_id=203606969 instance=ExtResource("4_c4eaj")]
+position = Vector2(-1959.73333, -177)
+scale = Vector2(0.844444444, 1)
+
+[node name="Шипы при приземлении 02" parent="02 Влево/StaticBody2D12" unique_id=231104669 instance=ExtResource("11_dai8f")]
+position = Vector2(2.38420658, -31.2)
+scale = Vector2(0.757894737, 0.8)
 
 [node name="StaticBody2D13" parent="02 Влево" unique_id=1244798290 instance=ExtResource("4_c4eaj")]
-position = Vector2(-2325, -261)
+position = Vector2(-2324.66667, -261)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D17" parent="02 Влево" unique_id=122558279 instance=ExtResource("4_c4eaj")]
-position = Vector2(-2730, -333)
+position = Vector2(-2729.66667, -333)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D16" parent="02 Влево" unique_id=1190265059 instance=ExtResource("4_c4eaj")]
-position = Vector2(-3093, -417)
+position = Vector2(-3082.31111, -417)
+scale = Vector2(1.12592593, 1)
 
 [node name="Монета 06" parent="02 Влево/StaticBody2D16" unique_id=81775009 instance=ExtResource("6_coin3")]
-position = Vector2(-11, -30)
+position = Vector2(-19.2631579, -30)
+scale = Vector2(0.888157895, 1)
 
 [node name="StaticBody2D26" parent="02 Влево" unique_id=1311417716 instance=ExtResource("4_c4eaj")]
-position = Vector2(-3224, -417)
+position = Vector2(-3234.31111, -417)
+scale = Vector2(1.12592593, 1)
 
 [node name="03 Вправо" type="Node2D" parent="." unique_id=1460097856]
 position = Vector2(947, -229)
 
 [node name="StaticBody2D15" parent="03 Вправо" unique_id=2045328053 instance=ExtResource("4_c4eaj")]
-position = Vector2(44, 7)
+position = Vector2(44.3333333, 7)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D14" parent="03 Вправо" unique_id=499615513 instance=ExtResource("4_c4eaj")]
-position = Vector2(465, -49)
+position = Vector2(465.333333, -49)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D18" parent="03 Вправо" unique_id=1697898818 instance=ExtResource("4_c4eaj")]
-position = Vector2(846, -141)
+position = Vector2(835.688889, -141)
+scale = Vector2(1.12592593, 1)
 
 [node name="Монета 07" parent="03 Вправо/StaticBody2D18" unique_id=216877493 instance=ExtResource("6_coin3")]
-position = Vector2(40, -30)
+position = Vector2(44.6842105, -30)
+scale = Vector2(0.888157895, 1)
 
 [node name="StaticBody2D27" parent="03 Вправо" unique_id=1988211650 instance=ExtResource("4_c4eaj")]
-position = Vector2(977, -141)
+position = Vector2(987.688889, -141)
+scale = Vector2(1.12592593, 1)
 
 [node name="Место 03 Струя пара" type="Marker2D" parent="03 Вправо" unique_id=174233504]
 position = Vector2(1255, -148)
 gizmo_extents = 18.0
 
 [node name="StaticBody2D19" parent="03 Вправо" unique_id=1412608146 instance=ExtResource("4_c4eaj")]
-position = Vector2(1490, -141)
+position = Vector2(1384.28889, -141)
+scale = Vector2(0.859259259, 1)
+
+[node name="Свободная часть площадки" parent="03 Вправо" unique_id=188397282 instance=ExtResource("4_c4eaj")]
+position = Vector2(1500.28889, -141)
+scale = Vector2(0.859259259, 1)
+
+[node name="Шипы при приземлении 03" parent="03 Вправо/StaticBody2D19" unique_id=184244223 instance=ExtResource("11_dai8f")]
+position = Vector2(-3.93232888, -31.9)
+scale = Vector2(0.77974138, 0.85)
 
 [node name="StaticBody2D20" parent="03 Вправо" unique_id=2091922896 instance=ExtResource("4_c4eaj")]
-position = Vector2(1871, -233)
+position = Vector2(1871.33333, -233)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D21" parent="03 Вправо" unique_id=550242346 instance=ExtResource("4_c4eaj")]
-position = Vector2(2252, -313)
+position = Vector2(2241.68889, -313)
+scale = Vector2(1.12592593, 1)
 
 [node name="Монета 08" parent="03 Вправо/StaticBody2D21" unique_id=3547057 instance=ExtResource("6_coin3")]
-position = Vector2(51, -30)
+position = Vector2(54.4539474, -30)
+scale = Vector2(0.888157895, 1)
 
 [node name="StaticBody2D28" parent="03 Вправо" unique_id=1059089191 instance=ExtResource("4_c4eaj")]
-position = Vector2(2383, -313)
+position = Vector2(2393.68889, -313)
+scale = Vector2(1.12592593, 1)
 
 [node name="04 Влево" type="Node2D" parent="." unique_id=1436819608]
 position = Vector2(2917, -633)
 
 [node name="StaticBody2D29" parent="04 Влево" unique_id=796501639 instance=ExtResource("4_c4eaj")]
-position = Vector2(-87, 7)
+position = Vector2(-86.6666667, 7)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D30" parent="04 Влево" unique_id=2101413207 instance=ExtResource("4_c4eaj")]
-position = Vector2(-459, -91)
+position = Vector2(-448.311111, -83)
+scale = Vector2(1.12592593, 1)
 
 [node name="StaticBody2D31" parent="04 Влево" unique_id=1943403922 instance=ExtResource("4_c4eaj")]
-position = Vector2(-590, -91)
+position = Vector2(-600.311111, -83)
+scale = Vector2(1.12592593, 1)
 
 [node name="Место 04 Пресс" type="Marker2D" parent="04 Влево" unique_id=123708153]
 position = Vector2(-829, -98)
 gizmo_extents = 18.0
 
 [node name="StaticBody2D32" parent="04 Влево" unique_id=838419377 instance=ExtResource("4_c4eaj")]
-position = Vector2(-1111, -91)
+position = Vector2(-995.2, -83)
+scale = Vector2(0.866666667, 1)
 
-[node name="Монета 09" parent="04 Влево/StaticBody2D32" unique_id=8840192 instance=ExtResource("6_coin3")]
-position = Vector2(7, -30)
+[node name="Свободная часть площадки" parent="04 Влево" unique_id=23667528 instance=ExtResource("4_c4eaj")]
+position = Vector2(-1112.2, -83)
+scale = Vector2(0.866666667, 1)
+
+[node name="Монета 09" parent="04 Влево/Свободная часть площадки" unique_id=8840192 instance=ExtResource("6_coin3")]
+position = Vector2(16.3846154, -43)
+scale = Vector2(1.15384615, 1)
+
+[node name="Шипы при приземлении 04" parent="04 Влево/StaticBody2D32" unique_id=995358302 instance=ExtResource("11_dai8f")]
+position = Vector2(0.646153846, -32.32)
+scale = Vector2(0.784615384, 0.88)
 
 [node name="StaticBody2D33" parent="04 Влево" unique_id=829923414 instance=ExtResource("4_c4eaj")]
-position = Vector2(-1483, -189)
+position = Vector2(-1482.66667, -177)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D34" parent="04 Влево" unique_id=1483896104 instance=ExtResource("4_c4eaj")]
-position = Vector2(-1850, -273)
+position = Vector2(-1839.31111, -269)
+scale = Vector2(1.12592593, 1)
 
 [node name="StaticBody2D35" parent="04 Влево" unique_id=691161821 instance=ExtResource("4_c4eaj")]
-position = Vector2(-1981, -273)
+position = Vector2(-1991.31111, -269)
+scale = Vector2(1.12592593, 1)
 
 [node name="05 Вправо" type="Node2D" parent="." unique_id=1715958809]
 position = Vector2(1390, -997)
 
 [node name="StaticBody2D36" parent="05 Вправо" unique_id=2085931713 instance=ExtResource("4_c4eaj")]
-position = Vector2(44, 7)
+position = Vector2(44.3333333, 7)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D37" parent="05 Вправо" unique_id=1519981197 instance=ExtResource("4_c4eaj")]
-position = Vector2(471, -49)
+position = Vector2(471.333333, -49)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D38" parent="05 Вправо" unique_id=490253160 instance=ExtResource("4_c4eaj")]
-position = Vector2(924, -97)
+position = Vector2(924.333333, -97)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D39" parent="05 Вправо" unique_id=1732407608 instance=ExtResource("4_c4eaj")]
-position = Vector2(1345, -173)
+position = Vector2(1334.68889, -173)
+scale = Vector2(1.12592593, 1)
 
 [node name="Монета 10" parent="05 Вправо/StaticBody2D39" unique_id=251800220 instance=ExtResource("6_coin3")]
-position = Vector2(42, -30)
+position = Vector2(46.4605263, -30)
+scale = Vector2(0.888157895, 1)
 
 [node name="StaticBody2D40" parent="05 Вправо" unique_id=720778070 instance=ExtResource("4_c4eaj")]
-position = Vector2(1476, -173)
+position = Vector2(1486.68889, -173)
+scale = Vector2(1.12592593, 1)
 
 [node name="Место 05 Камнепад" type="Marker2D" parent="05 Вправо" unique_id=254564564]
 position = Vector2(1753, -180)
 gizmo_extents = 18.0
 
 [node name="StaticBody2D41" parent="05 Вправо" unique_id=1662533093 instance=ExtResource("4_c4eaj")]
-position = Vector2(1987, -173)
+position = Vector2(1987.33333, -173)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D42" parent="05 Вправо" unique_id=916996771 instance=ExtResource("4_c4eaj")]
-position = Vector2(2388, -257)
+position = Vector2(2388.33333, -257)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D43" parent="05 Вправо" unique_id=898965507 instance=ExtResource("4_c4eaj")]
-position = Vector2(2797, -333)
+position = Vector2(2797.33333, -333)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D44" parent="05 Вправо" unique_id=211207801 instance=ExtResource("4_c4eaj")]
-position = Vector2(3174, -417)
+position = Vector2(3163.68889, -417)
+scale = Vector2(1.12592593, 1)
 
 [node name="Монета 11" parent="05 Вправо/StaticBody2D44" unique_id=68275456 instance=ExtResource("6_coin3")]
-position = Vector2(54, -30)
+position = Vector2(57.1184211, -30)
+scale = Vector2(0.888157895, 1)
 
 [node name="StaticBody2D45" parent="05 Вправо" unique_id=36854426 instance=ExtResource("4_c4eaj")]
-position = Vector2(3305, -417)
+position = Vector2(3315.68889, -417)
+scale = Vector2(1.12592593, 1)
 
 [node name="06 Влево" type="Node2D" parent="." unique_id=873335543]
 position = Vector2(4270, -1501)
 
 [node name="StaticBody2D46" parent="06 Влево" unique_id=1597251249 instance=ExtResource("4_c4eaj")]
-position = Vector2(-87, 7)
+position = Vector2(-86.6666667, 7)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D47" parent="06 Влево" unique_id=125789087 instance=ExtResource("4_c4eaj")]
-position = Vector2(-500, -61)
+position = Vector2(-499.666667, -61)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D48" parent="06 Влево" unique_id=49885670 instance=ExtResource("4_c4eaj")]
-position = Vector2(-893, -153)
+position = Vector2(-882.311111, -153)
+scale = Vector2(1.12592593, 1)
 
 [node name="Монета 12" parent="06 Влево/StaticBody2D48" unique_id=255790160 instance=ExtResource("6_coin3")]
-position = Vector2(2, -30)
+position = Vector2(-7.71710526, -30)
+scale = Vector2(0.888157895, 1)
 
 [node name="StaticBody2D49" parent="06 Влево" unique_id=1335812343 instance=ExtResource("4_c4eaj")]
-position = Vector2(-1024, -153)
+position = Vector2(-1034.31111, -153)
+scale = Vector2(1.12592593, 1)
 
 [node name="Место 06 Шипы" type="Marker2D" parent="06 Влево" unique_id=117320149]
 position = Vector2(-1266, -160)
 gizmo_extents = 18.0
 
 [node name="StaticBody2D50" parent="06 Влево" unique_id=335782913 instance=ExtResource("4_c4eaj")]
-position = Vector2(-1551, -153)
+position = Vector2(-1436.64444, -153)
+scale = Vector2(0.903703704, 1)
+
+[node name="Свободная часть площадки" parent="06 Влево" unique_id=68803403 instance=ExtResource("4_c4eaj")]
+position = Vector2(-1558.64444, -153)
+scale = Vector2(0.903703704, 1)
+
+[node name="Шипы при приземлении 06" parent="06 Влево/StaticBody2D50" unique_id=186551781 instance=ExtResource("11_dai8f")]
+position = Vector2(1.70901147, -32.6)
+scale = Vector2(0.774590164, 0.9)
 
 [node name="StaticBody2D51" parent="06 Влево" unique_id=1106941653 instance=ExtResource("4_c4eaj")]
-position = Vector2(-1944, -245)
+position = Vector2(-1943.66667, -245)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D52" parent="06 Влево" unique_id=1070512579 instance=ExtResource("4_c4eaj")]
-position = Vector2(-2379, -309)
+position = Vector2(-2368.31111, -309)
+scale = Vector2(1.12592593, 1)
 
 [node name="Монета 13" parent="06 Влево/StaticBody2D52" unique_id=214556880 instance=ExtResource("6_coin3")]
-position = Vector2(2, -30)
+position = Vector2(-7.71710526, -30)
+scale = Vector2(0.888157895, 1)
 
 [node name="StaticBody2D53" parent="06 Влево" unique_id=603757933 instance=ExtResource("4_c4eaj")]
-position = Vector2(-2510, -309)
+position = Vector2(-2520.31111, -309)
+scale = Vector2(1.12592593, 1)
 
 [node name="StaticBody2D54" parent="06 Влево" unique_id=1012302513 instance=ExtResource("4_c4eaj")]
-position = Vector2(-2937, -381)
+position = Vector2(-2936.66667, -381)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D55" parent="06 Влево" unique_id=1252550755 instance=ExtResource("4_c4eaj")]
-position = Vector2(-3350, -457)
+position = Vector2(-3349.66667, -457)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D56" parent="06 Влево" unique_id=638741877 instance=ExtResource("4_c4eaj")]
-position = Vector2(-3723, -545)
+position = Vector2(-3712.31111, -545)
+scale = Vector2(1.12592593, 1)
 
 [node name="Монета 14" parent="06 Влево/StaticBody2D56" unique_id=107152569 instance=ExtResource("6_coin3")]
-position = Vector2(-9, -30)
+position = Vector2(-17.4868421, -30)
+scale = Vector2(0.888157895, 1)
 
 [node name="StaticBody2D57" parent="06 Влево" unique_id=1982965107 instance=ExtResource("4_c4eaj")]
-position = Vector2(-3854, -545)
+position = Vector2(-3864.31111, -545)
+scale = Vector2(1.12592593, 1)
 
 [node name="07 Вправо" type="Node2D" parent="." unique_id=193916776]
 position = Vector2(880, -2137)
 
 [node name="StaticBody2D58" parent="07 Вправо" unique_id=706648523 instance=ExtResource("4_c4eaj")]
-position = Vector2(44, 7)
+position = Vector2(44.3333333, 7)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D59" parent="07 Вправо" unique_id=2122467144 instance=ExtResource("4_c4eaj")]
-position = Vector2(453, -69)
+position = Vector2(453.333333, -69)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D60" parent="07 Вправо" unique_id=835875302 instance=ExtResource("4_c4eaj")]
-position = Vector2(898, -125)
+position = Vector2(898.333333, -125)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D61" parent="07 Вправо" unique_id=3223885 instance=ExtResource("4_c4eaj")]
-position = Vector2(1309, -209)
+position = Vector2(1298.68889, -209)
+scale = Vector2(1.12592593, 1)
 
 [node name="Монета 15" parent="07 Вправо/StaticBody2D61" unique_id=123019694 instance=ExtResource("6_coin3")]
-position = Vector2(34, -30)
+position = Vector2(39.3552632, -30)
+scale = Vector2(0.888157895, 1)
 
 [node name="StaticBody2D62" parent="07 Вправо" unique_id=460903499 instance=ExtResource("4_c4eaj")]
-position = Vector2(1440, -209)
+position = Vector2(1450.68889, -209)
+scale = Vector2(1.12592593, 1)
 
 [node name="Место 07 Пресс" type="Marker2D" parent="07 Вправо" unique_id=113266042]
 position = Vector2(1725, -216)
 gizmo_extents = 18.0
 
 [node name="StaticBody2D63" parent="07 Вправо" unique_id=1232535074 instance=ExtResource("4_c4eaj")]
-position = Vector2(1967, -209)
+position = Vector2(1855.31111, -209)
+scale = Vector2(0.874074074, 1)
+
+[node name="Свободная часть площадки" parent="07 Вправо" unique_id=22519241 instance=ExtResource("4_c4eaj")]
+position = Vector2(1973.31111, -209)
+scale = Vector2(0.874074074, 1)
+
+[node name="Шипы при приземлении 07" parent="07 Вправо/StaticBody2D63" unique_id=204641095 instance=ExtResource("11_dai8f")]
+position = Vector2(-2.52965975, -32.6)
+scale = Vector2(0.800847458, 0.9)
 
 [node name="StaticBody2D64" parent="07 Вправо" unique_id=704554463 instance=ExtResource("4_c4eaj")]
-position = Vector2(2358, -301)
+position = Vector2(2358.33333, -301)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D65" parent="07 Вправо" unique_id=215966372 instance=ExtResource("4_c4eaj")]
-position = Vector2(2745, -385)
+position = Vector2(2734.68889, -385)
+scale = Vector2(1.12592593, 1)
 
 [node name="Монета 16" parent="07 Вправо/StaticBody2D65" unique_id=111092128 instance=ExtResource("6_coin3")]
-position = Vector2(49, -30)
+position = Vector2(52.6776316, -30)
+scale = Vector2(0.888157895, 1)
 
 [node name="StaticBody2D66" parent="07 Вправо" unique_id=1061099705 instance=ExtResource("4_c4eaj")]
-position = Vector2(2876, -385)
+position = Vector2(2886.68889, -385)
+scale = Vector2(1.12592593, 1)
 
 [node name="08 Влево" type="Node2D" parent="." unique_id=140375644]
 position = Vector2(3341, -2617)
 
 [node name="StaticBody2D67" parent="08 Влево" unique_id=1534062571 instance=ExtResource("4_c4eaj")]
-position = Vector2(-87, 7)
+position = Vector2(-61.6666667, 7)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D68" parent="08 Влево" unique_id=115956142 instance=ExtResource("4_c4eaj")]
-position = Vector2(-490, -73)
+position = Vector2(-401.888889, -73)
+scale = Vector2(1.40740741, 1)
 
 [node name="StaticBody2D69" parent="08 Влево" unique_id=1874151336 instance=ExtResource("4_c4eaj")]
-position = Vector2(-917, -145)
+position = Vector2(-1073.31111, -131)
+scale = Vector2(1.12592593, 1)
 
 [node name="Монета 17" parent="08 Влево/StaticBody2D69" unique_id=133829172 instance=ExtResource("6_coin3")]
-position = Vector2(1, -30)
+position = Vector2(-1.49999975, -30)
+scale = Vector2(0.888157895, 1)
 
 [node name="StaticBody2D70" parent="08 Влево" unique_id=1887100278 instance=ExtResource("4_c4eaj")]
-position = Vector2(-1048, -145)
+position = Vector2(-1225.31111, -131)
+scale = Vector2(1.12592593, 1)
 
 [node name="StaticBody2D71" parent="08 Влево" unique_id=1898317543 instance=ExtResource("4_c4eaj")]
-position = Vector2(-1489, -209)
+position = Vector2(-1558.66667, -209)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D72" parent="08 Влево" unique_id=902999157 instance=ExtResource("4_c4eaj")]
-position = Vector2(-1912, -285)
+position = Vector2(-1911.66667, -285)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D73" parent="08 Влево" unique_id=805659811 instance=ExtResource("4_c4eaj")]
-position = Vector2(-2299, -369)
+position = Vector2(-2288.31111, -369)
+scale = Vector2(1.12592593, 1)
 
 [node name="StaticBody2D74" parent="08 Влево" unique_id=1090683336 instance=ExtResource("4_c4eaj")]
-position = Vector2(-2430, -369)
+position = Vector2(-2440.31111, -369)
+scale = Vector2(1.12592593, 1)
 
 [node name="09 Вправо" type="Node2D" parent="." unique_id=1040047196]
 position = Vector2(1377, -3077)
 
 [node name="StaticBody2D75" parent="09 Вправо" unique_id=1888466469 instance=ExtResource("4_c4eaj")]
-position = Vector2(44, 7)
+position = Vector2(44.3333333, 7)
+scale = Vector2(1.22222222, 1)
 
 [node name="Монета 18" parent="09 Вправо/StaticBody2D75" unique_id=35158693 instance=ExtResource("6_coin3")]
-position = Vector2(35, -30)
+position = Vector2(28.3636364, -30)
+scale = Vector2(0.818181818, 1)
 
 [node name="StaticBody2D76" parent="09 Вправо" unique_id=1401660630 instance=ExtResource("4_c4eaj")]
-position = Vector2(456, -77)
+position = Vector2(456.333333, -77)
+scale = Vector2(1.22222222, 1)
 
 [node name="Место 08 Струя пара" type="Marker2D" parent="09 Вправо" unique_id=46290311]
 position = Vector2(746, -84)
 gizmo_extents = 18.0
 
 [node name="StaticBody2D77" parent="09 Вправо" unique_id=1351173998 instance=ExtResource("4_c4eaj")]
-position = Vector2(993, -77)
+position = Vector2(862.677778, -77)
+scale = Vector2(0.951851852, 1)
 
-[node name="Монета 19" parent="09 Вправо/StaticBody2D77" unique_id=173982599 instance=ExtResource("6_coin3")]
-position = Vector2(30, -30)
+[node name="Свободная часть площадки" parent="09 Вправо" unique_id=127811806 instance=ExtResource("4_c4eaj")]
+position = Vector2(991.177778, -77)
+scale = Vector2(0.951851852, 1)
+
+[node name="Монета 19" parent="09 Вправо/Свободная часть площадки" unique_id=173982599 instance=ExtResource("6_coin3")]
+position = Vector2(-35.9066148, -43)
+scale = Vector2(1.05058366, 1)
+
+[node name="Шипы при приземлении 09" parent="09 Вправо/StaticBody2D77" unique_id=240649875 instance=ExtResource("11_dai8f")]
+position = Vector2(-6.42723759, -33.3)
+scale = Vector2(0.756420233, 0.95)
 
 [node name="StaticBody2D78" parent="09 Вправо" unique_id=966947052 instance=ExtResource("4_c4eaj")]
-position = Vector2(1385, -169)
+position = Vector2(1374.68889, -169)
+scale = Vector2(1.12592593, 1)
 
 [node name="StaticBody2D79" parent="09 Вправо" unique_id=1151491949 instance=ExtResource("4_c4eaj")]
-position = Vector2(1516, -169)
+position = Vector2(1526.68889, -169)
+scale = Vector2(1.12592593, 1)
 
 [node name="StaticBody2D80" parent="09 Вправо" unique_id=188925410 instance=ExtResource("4_c4eaj")]
-position = Vector2(1929, -249)
+position = Vector2(1929.33333, -249)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D81" parent="09 Вправо" unique_id=12484216 instance=ExtResource("4_c4eaj")]
-position = Vector2(2366, -321)
+position = Vector2(2366.33333, -321)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D82" parent="09 Вправо" unique_id=1481989600 instance=ExtResource("4_c4eaj")]
-position = Vector2(2821, -377)
+position = Vector2(2821.33333, -377)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D83" parent="09 Вправо" unique_id=1173619987 instance=ExtResource("4_c4eaj")]
-position = Vector2(3214, -461)
+position = Vector2(3203.68889, -461)
+scale = Vector2(1.12592593, 1)
 
 [node name="Монета 20" parent="09 Вправо/StaticBody2D83" unique_id=84334813 instance=ExtResource("6_coin3")]
-position = Vector2(46, -30)
+position = Vector2(50.0131579, -30)
+scale = Vector2(0.888157895, 1)
 
 [node name="StaticBody2D84" parent="09 Вправо" unique_id=207838877 instance=ExtResource("4_c4eaj")]
-position = Vector2(3345, -461)
+position = Vector2(3355.68889, -461)
+scale = Vector2(1.12592593, 1)
 
 [node name="10 Влево" type="Node2D" parent="." unique_id=1409230119]
 position = Vector2(4272, -3629)
 
 [node name="StaticBody2D170" parent="10 Влево" unique_id=1196360174 instance=ExtResource("4_c4eaj")]
-position = Vector2(-87, 7)
+position = Vector2(-64.6666667, 7)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D171" parent="10 Влево" unique_id=1681687532 instance=ExtResource("4_c4eaj")]
-position = Vector2(-530, -69)
+position = Vector2(-412.222222, -69)
+scale = Vector2(1.51851852, 1)
 
 [node name="StaticBody2D172" parent="10 Влево" unique_id=1870096213 instance=ExtResource("4_c4eaj")]
-position = Vector2(-997, -133)
+position = Vector2(-1110.22222, -137)
+scale = Vector2(1.18518519, 1)
 
 [node name="Монета 21" parent="10 Влево/StaticBody2D172" unique_id=53972695 instance=ExtResource("6_coin3")]
-position = Vector2(4, -30)
+position = Vector2(-15.843749, -30)
+scale = Vector2(0.84375, 1)
 
 [node name="StaticBody2D173" parent="10 Влево" unique_id=1507834409 instance=ExtResource("4_c4eaj")]
-position = Vector2(-1128, -133)
+position = Vector2(-1270.22222, -137)
+scale = Vector2(1.18518519, 1)
 
 [node name="StaticBody2D174" parent="10 Влево" unique_id=75210262 instance=ExtResource("4_c4eaj")]
-position = Vector2(-1603, -189)
+position = Vector2(-1602.66667, -189)
+scale = Vector2(1.22222222, 1)
 
 [node name="StaticBody2D175" parent="10 Влево" unique_id=211751893 instance=ExtResource("4_c4eaj")]
-position = Vector2(-2056, -261)
+position = Vector2(-2055.66667, -261)
+scale = Vector2(1.22222222, 1)
 
 [node name="Финиш" parent="10 Влево" unique_id=541995763 instance=ExtResource("2_tyo6h")]
 position = Vector2(-3764, -293)
@@ -490,10 +646,18 @@ offset_bottom = 54.0
 theme_override_font_sizes/font_size = 20
 text = "Высота: 0м"
 
-[node name="Spikes" parent="." unique_id=995358302 instance=ExtResource("11_dai8f")]
-position = Vector2(1851, 626)
-
 [node name="BonusArea" parent="." unique_id=734793560 instance=ExtResource("12_k3gkc")]
-position = Vector2(1993, 568)
+position = Vector2(2918, 429)
+
+[node name="Бонус 05" parent="." unique_id=67608045 instance=ExtResource("12_k3gkc")]
+position = Vector2(3027, -1277)
+
+[node name="BonusArea2" parent="." unique_id=1284185604 instance=ExtResource("12_k3gkc")]
+position = Vector2(2740, -2804)
+scale = Vector2(2.2, 1.55)
+
+[node name="Бонус 10" parent="." unique_id=13976472 instance=ExtResource("12_k3gkc")]
+position = Vector2(3653, -3812)
+scale = Vector2(2.2, 1.55)
 
 [connection signal="won" from="DONI" to="VictoryScreen" method="_on_doni_won"]

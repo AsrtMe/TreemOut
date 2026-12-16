@@ -88,7 +88,58 @@ position = Vector2(1, -8.5)
 shape = SubResource("RectangleShape2D_57qmd")
 
 [node name="Coin" parent="." unique_id=917144863 instance=ExtResource("6_c35w1")]
-position = Vector2(1011, 617)
+position = Vector2(1000, 595)
+
+[node name="Coin5" parent="." unique_id=235721375 instance=ExtResource("6_c35w1")]
+position = Vector2(376, 574)
+
+[node name="Coin6" parent="." unique_id=317720588 instance=ExtResource("6_c35w1")]
+position = Vector2(376, 574)
+
+[node name="Coin7" parent="." unique_id=2062728535 instance=ExtResource("6_c35w1")]
+position = Vector2(376, 574)
+
+[node name="Coin8" parent="." unique_id=1425949050 instance=ExtResource("6_c35w1")]
+position = Vector2(376, 574)
+
+[node name="Coin9" parent="." unique_id=1561774427 instance=ExtResource("6_c35w1")]
+position = Vector2(376, 574)
+
+[node name="Coin10" parent="." unique_id=1568125433 instance=ExtResource("6_c35w1")]
+position = Vector2(376, 574)
+
+[node name="Coin11" parent="." unique_id=361291496 instance=ExtResource("6_c35w1")]
+position = Vector2(376, 574)
+
+[node name="Coin12" parent="." unique_id=820937527 instance=ExtResource("6_c35w1")]
+position = Vector2(376, 574)
+
+[node name="Coin13" parent="." unique_id=2074206983 instance=ExtResource("6_c35w1")]
+position = Vector2(376, 574)
+
+[node name="Coin14" parent="." unique_id=695033937 instance=ExtResource("6_c35w1")]
+position = Vector2(376, 574)
+
+[node name="Coin15" parent="." unique_id=1421153888 instance=ExtResource("6_c35w1")]
+position = Vector2(376, 574)
+
+[node name="Coin16" parent="." unique_id=1399370726 instance=ExtResource("6_c35w1")]
+position = Vector2(376, 574)
+
+[node name="Coin17" parent="." unique_id=1934255717 instance=ExtResource("6_c35w1")]
+position = Vector2(376, 574)
+
+[node name="Coin18" parent="." unique_id=2074932196 instance=ExtResource("6_c35w1")]
+position = Vector2(376, 574)
+
+[node name="Coin19" parent="." unique_id=1351646301 instance=ExtResource("6_c35w1")]
+position = Vector2(376, 574)
+
+[node name="Coin20" parent="." unique_id=3280556 instance=ExtResource("6_c35w1")]
+position = Vector2(376, 574)
+
+[node name="Coin21" parent="." unique_id=1162111221 instance=ExtResource("6_c35w1")]
+position = Vector2(376, 574)
 
 [node name="Coin4" parent="." unique_id=906936619 instance=ExtResource("6_c35w1")]
 position = Vector2(4636, 552)
