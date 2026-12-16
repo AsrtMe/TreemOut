@@ -9,6 +9,7 @@ var rolls: int = 0
 var start_time: int = 0
 var completion_time: int = 0
 var time_left: float = 0.0
+var tutorial_completed: bool = false
 
 func pixels_to_meters(pixels: float) -> float:
 	return pixels / PIXELS_PER_METER

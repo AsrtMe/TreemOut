@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://eakk3mch0knc" path="res://TCNS/doni.tscn" id="1_lpjth"]
 [ext_resource type="Script" uid="uid://b04jbgsbax8yp" path="res://TCNS/portal.gd" id="2_oa4su"]
 [ext_resource type="PackedScene" uid="uid://dc6tunaet4q6y" path="res://TCNS/time_machine.tscn" id="3_d3cpg"]
+[ext_resource type="PackedScene" uid="uid://dt7i7lpkjobun" path="res://TCNS/npc.tscn" id="5_liq52"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lpjth"]
 size = Vector2(1508.5, 22)
@@ -86,5 +87,8 @@ position = Vector2(753, 364)
 enabled = false
 limit_enabled = false
 position_smoothing_speed = 7.0
+
+[node name="NPC" parent="." unique_id=1652029880 instance=ExtResource("5_liq52")]
+position = Vector2(951, 600)
 
 [connection signal="body_entered" from="Portal" to="Portal" method="_on_body_entered"]

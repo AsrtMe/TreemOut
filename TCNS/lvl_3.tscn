@@ -11,6 +11,7 @@
 [ext_resource type="PackedScene" uid="uid://bsplh7mqtresw" path="res://TCNS/victory_screen.tscn" id="8_fvn64"]
 [ext_resource type="PackedScene" uid="uid://c5dbb2kj6fiq6" path="res://TCNS/Deadscreen.tscn" id="10_dai8f"]
 [ext_resource type="PackedScene" uid="uid://xyg0g6txrff4" path="res://TCNS/spikes.tscn" id="11_dai8f"]
+[ext_resource type="PackedScene" uid="uid://c66on54va1tpt" path="res://TCNS/bonus_area.tscn" id="12_k3gkc"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8l5p1"]
 size = Vector2(98, 159)
@@ -491,5 +492,8 @@ text = "Высота: 0м"
 
 [node name="Spikes" parent="." unique_id=995358302 instance=ExtResource("11_dai8f")]
 position = Vector2(1851, 626)
+
+[node name="BonusArea" parent="." unique_id=734793560 instance=ExtResource("12_k3gkc")]
+position = Vector2(1993, 568)
 
 [connection signal="won" from="DONI" to="VictoryScreen" method="_on_doni_won"]

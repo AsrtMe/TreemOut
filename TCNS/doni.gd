@@ -29,6 +29,12 @@ func die() -> void:
 	
 func win() -> void:
 	state_machine.on_child_transition(state_machine.current_state, "victory")
+	
+func start_dialogue() -> void:
+	state_machine.on_child_transition(state_machine.current_state, "dialogue")
+
+func end_dialogue() -> void:
+	state_machine.on_child_transition(state_machine.current_state, "idle")
 
 func get_bonus():
 	jumps_left += 1

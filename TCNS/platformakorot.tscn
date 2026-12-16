@@ -1,10 +1,19 @@
 [gd_scene format=3 uid="uid://c25njki30ti2c"]
 
+[ext_resource type="Texture2D" uid="uid://d3d8ephmcwsb2" path="res://assets/platform/korotkaya.png" id="1_hshqq"]
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
-size = Vector2(131, 11)
+size = Vector2(135, 28)
 
 [node name="StaticBody2D" type="StaticBody2D" unique_id=141353478]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=742188966]
-position = Vector2(21.5, -1.5)
+visible = false
+position = Vector2(-1.5, -6)
 shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=986197286]
+texture_filter = 1
+position = Vector2(-3.000002, 5)
+scale = Vector2(2.34375, 1.9999998)
+texture = ExtResource("1_hshqq")

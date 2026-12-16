@@ -1,10 +1,19 @@
 [gd_scene format=3 uid="uid://clumw03ivf1pg"]
 
+[ext_resource type="Texture2D" uid="uid://da2pype8wiohm" path="res://assets/platform/dlinnayz.png" id="1_0ysc3"]
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
 size = Vector2(1505, 38)
 
 [node name="StaticBody2D" type="StaticBody2D" unique_id=2144184628]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=64183507]
+visible = false
 position = Vector2(752.5, -21)
 shape = SubResource("RectangleShape2D_yf5fn")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1847694177]
+texture_filter = 1
+position = Vector2(750, 70.50001)
+scale = Vector2(12.109376, 8.031251)
+texture = ExtResource("1_0ysc3")

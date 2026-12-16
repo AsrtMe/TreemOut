@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://dt7i7lpkjobun"]
+
+[ext_resource type="Script" uid="uid://bde1uff4tns8v" path="res://TCNS/npc.gd" id="1_aver1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_aver1"]
+size = Vector2(166, 190)
+
+[node name="NPC" type="Area2D" unique_id=1652029880]
+script = ExtResource("1_aver1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2115130848]
+shape = SubResource("RectangleShape2D_aver1")
+
+[node name="InteractLabel" type="Label" parent="." unique_id=210508116]
+offset_left = -59.0
+offset_top = -130.0
+offset_right = 61.0
+offset_bottom = -107.0
+text = "E - Поговорить"
+
+[node name="DialogueLabel" type="Label" parent="." unique_id=1116495986]
+offset_left = -59.0
+offset_top = -127.0
+offset_right = 61.0
+offset_bottom = -104.0
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=608895132]
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

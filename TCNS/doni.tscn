@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://p5qhf88m8xpm" path="res://assets/Player/Sprite-Run-Sheet.png" id="4_w3j4o"]
 [ext_resource type="Script" uid="uid://b4qxhg5bvikci" path="res://TCNS/dead.gd" id="5_x4mlx"]
 [ext_resource type="Script" uid="uid://c0oej67avu4p3" path="res://TCNS/victory.gd" id="8_w3j4o"]
+[ext_resource type="Script" uid="uid://nxw0nph4xsxt" path="res://TCNS/dialouge.gd" id="9_sahaw"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_qtefo"]
 atlas = ExtResource("2_qtefo")
@@ -218,4 +219,8 @@ player = NodePath("../..")
 
 [node name="Victory" type="Node" parent="StateMachine" unique_id=1808632740 node_paths=PackedStringArray("player")]
 script = ExtResource("8_w3j4o")
+player = NodePath("../..")
+
+[node name="Dialogue" type="Node" parent="StateMachine" unique_id=1627900392 node_paths=PackedStringArray("player")]
+script = ExtResource("9_sahaw")
 player = NodePath("../..")
