@@ -1,5 +1,4 @@
 extends Node
-## Звуки живут между сценами. Игровые узлы и их коллизии остаются без изменений.
 
 const MENU := "res://TCNS/main_menu.tscn"
 const HUB := "res://TCNS/hub.tscn"
@@ -18,7 +17,6 @@ var _death_frame := -1
 
 
 func _ready() -> void:
-	# После физики Дони. Загружаем записи только в запущенной игре.
 	process_physics_priority = 100
 	var sounds: PackedScene = load("res://audio/Sounds.tscn")
 	add_child(sounds.instantiate())
@@ -51,7 +49,6 @@ func _on_node_added(node: Node) -> void:
 			node.pressed.connect(_on_start)
 
 
-# Озвучиваем состоявшийся переход, даже если предыдущая сцена уже выгружена.
 func _enter_scene(path: String) -> void:
 	if _scene_path == CAVE:
 		$Sounds/Cave.stop()
@@ -76,10 +73,8 @@ func _on_start() -> void:
 
 
 func _on_coin(sprite: AnimatedSprite2D) -> void:
-	# Повторный вход в зону исчезающей монеты не является новым сбором.
 	if sprite.animation != &"collect":
 		return
-	# Несколько монет в одной точке дают один звук за такт физики.
 	var frame := Engine.get_physics_frames()
 	if frame != _last_coin_frame:
 		_last_coin_frame = frame
@@ -116,7 +111,6 @@ func _physics_process(_delta: float) -> void:
 		return
 
 	var on_floor := _player.is_on_floor()
-	# Анимация Jump включается и при падении. Проверяем фактический толчок.
 	if Input.is_action_just_pressed("jump") and is_equal_approx(_player.velocity.y, -float(_player.jump_speed)):
 		if _has_bonus and not _grounded:
 			$Sounds/DoubleJump.play()
