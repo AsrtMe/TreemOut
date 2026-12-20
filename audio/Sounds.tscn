@@ -1,0 +1,90 @@
+[gd_scene format=3 uid="uid://rlqmujd3isb3"]
+
+[ext_resource type="AudioStream" path="res://audio/variants/Step.tres" id="1"]
+[ext_resource type="AudioStream" path="res://audio/variants/Jump.tres" id="2"]
+[ext_resource type="AudioStream" path="res://audio/variants/DoubleJump.tres" id="3"]
+[ext_resource type="AudioStream" path="res://audio/variants/Land.tres" id="4"]
+[ext_resource type="AudioStream" path="res://audio/variants/Coin.tres" id="5"]
+[ext_resource type="AudioStream" uid="uid://nu5gl4xu7l8j" path="res://audio/pickups/bonus.wav" id="6"]
+[ext_resource type="AudioStream" path="res://audio/variants/Spikes.tres" id="7"]
+[ext_resource type="AudioStream" uid="uid://behpur4kawd6k" path="res://audio/world/death.wav" id="8"]
+[ext_resource type="AudioStream" uid="uid://qhc1ic7u6b6c" path="res://audio/world/portal.wav" id="9"]
+[ext_resource type="AudioStream" uid="uid://doyx4qtsng7y0" path="res://audio/world/barrel.wav" id="10"]
+[ext_resource type="AudioStream" uid="uid://d1rx4ugw4ojr5" path="res://audio/world/victory.wav" id="11"]
+[ext_resource type="AudioStream" uid="uid://bs8h8w5ijgq0" path="res://audio/ui/start.wav" id="12"]
+[ext_resource type="AudioStream" uid="uid://c1p1ytgwmv58c" path="res://audio/ui/hover.wav" id="13"]
+[ext_resource type="AudioStream" uid="uid://q53yuw07u770" path="res://audio/ui/click.wav" id="14"]
+[ext_resource type="AudioStream" uid="uid://dy8croxx0ur3h" path="res://audio/ui/back.wav" id="15"]
+[ext_resource type="AudioStream" uid="uid://13svxch0hm18" path="res://audio/ambient/cave_loop.wav" id="16"]
+
+[node name="Sounds" type="Node" unique_id=102906926]
+
+[node name="Step" type="AudioStreamPlayer" parent="." unique_id=676426227]
+stream = ExtResource("1")
+max_polyphony = 3
+bus = &"SFX"
+
+[node name="Jump" type="AudioStreamPlayer" parent="." unique_id=1856975652]
+stream = ExtResource("2")
+max_polyphony = 3
+bus = &"SFX"
+
+[node name="DoubleJump" type="AudioStreamPlayer" parent="." unique_id=230177352]
+stream = ExtResource("3")
+bus = &"SFX"
+
+[node name="Land" type="AudioStreamPlayer" parent="." unique_id=306502499]
+stream = ExtResource("4")
+max_polyphony = 3
+bus = &"SFX"
+
+[node name="Coin" type="AudioStreamPlayer" parent="." unique_id=1914174439]
+stream = ExtResource("5")
+max_polyphony = 3
+bus = &"SFX"
+
+[node name="Bonus" type="AudioStreamPlayer" parent="." unique_id=1164099234]
+stream = ExtResource("6")
+bus = &"SFX"
+
+[node name="Spikes" type="AudioStreamPlayer" parent="." unique_id=919174870]
+stream = ExtResource("7")
+bus = &"SFX"
+
+[node name="Death" type="AudioStreamPlayer" parent="." unique_id=1118356351]
+stream = ExtResource("8")
+bus = &"SFX"
+
+[node name="Portal" type="AudioStreamPlayer" parent="." unique_id=953581513]
+stream = ExtResource("9")
+bus = &"SFX"
+
+[node name="Barrel" type="AudioStreamPlayer" parent="." unique_id=314652398]
+stream = ExtResource("10")
+bus = &"SFX"
+
+[node name="Victory" type="AudioStreamPlayer" parent="." unique_id=553242477]
+stream = ExtResource("11")
+bus = &"SFX"
+
+[node name="Start" type="AudioStreamPlayer" parent="." unique_id=1190691229]
+stream = ExtResource("12")
+bus = &"UI"
+
+[node name="Hover" type="AudioStreamPlayer" parent="." unique_id=1452433347]
+stream = ExtResource("13")
+max_polyphony = 3
+bus = &"UI"
+
+[node name="Click" type="AudioStreamPlayer" parent="." unique_id=1078832260]
+stream = ExtResource("14")
+max_polyphony = 3
+bus = &"UI"
+
+[node name="Back" type="AudioStreamPlayer" parent="." unique_id=145297538]
+stream = ExtResource("15")
+bus = &"UI"
+
+[node name="Cave" type="AudioStreamPlayer" parent="." unique_id=54527093]
+stream = ExtResource("16")
+bus = &"Ambience"

@@ -18,6 +18,7 @@ config/icon="res://icon.svg"
 [autoload]
 
 GameData="*uid://dr2mwni0afnjo"
+GameAudio="*res://audio/game_audio.gd"
 
 [display]
 
